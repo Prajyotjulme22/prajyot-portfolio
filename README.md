@@ -3,7 +3,7 @@
 This repository contains the source code for my **personal portfolio website**, showcasing my skills, projects, and services as a Full-Stack Developer.
 
 ## 🚀 Live Demo
-[View Portfolio](https://pratikthengane.netlify.app/) 
+[View Portfolio](https://guileless-cat-3db545.netlify.app/) 
 
 ---
 
@@ -31,10 +31,10 @@ To run this project locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/pthengane/ReactJs-Portfolio-Pratik.git
+git clone https://github.com/pthengane/ReactJs-Portfolio-Prajyot.git
 
 # Navigate to the project folder
-cd <ReactJs-Portfolio-Pratik>
+cd <ReactJs-Portfolio-Prajyot>
 
 # Install dependencies
 npm install
