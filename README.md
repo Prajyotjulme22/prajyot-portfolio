@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio - Pratik Thengane
+# 🌐 Personal Portfolio - Prajyot Julme
 
 This repository contains the source code for my **personal portfolio website**, showcasing my skills, projects, and services as a Full-Stack Developer.
 
